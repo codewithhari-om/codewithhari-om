@@ -1,0 +1,313 @@
+{
+ "key": "3b02917a",
+ "stars": 1,
+ "contributions": 30,
+ "repos": 15,
+ "followers": 13,
+ "languages": [
+  [
+   "Python",
+   68238
+  ],
+  [
+   "Dart",
+   57328
+  ],
+  [
+   "C++",
+   25660
+  ],
+  [
+   "CMake",
+   19800
+  ],
+  [
+   "Swift",
+   3434
+  ],
+  [
+   "HTML",
+   1535
+  ],
+  [
+   "C",
+   1488
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 1,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 15,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 5
+ },
+ "pins": [
+  {
+   "name": "QuakeShield",
+   "url": "https://github.com/codewithhari-om/QuakeShield",
+   "text": "Flutter-based Earthquake Early Warning and Seismic Monitoring App",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "PyTorch_MR",
+   "url": "https://github.com/codewithhari-om/PyTorch_MR",
+   "text": "Modern Robotics: Mechanics, Planning, and Control Code Library --- The primary purpose of the provided software is to be easy to read and educational, reinforcing the concepts in the book. The code is optimized neither for efficiency nor robustness.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Shadow-Byte",
+   "url": "https://github.com/codewithhari-om/Shadow-Byte",
+   "text": "π RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "trading-bot",
+   "url": "https://github.com/codewithhari-om/trading-bot",
+   "text": "A robust, modular, and scalable Python-based automatic intraday trading application using the Fyers API for Indian stock markets.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "anatomy",
+   "url": "https://github.com/codewithhari-om/anatomy",
+   "text": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "QuakeShield",
+   "url": "https://github.com/codewithhari-om/QuakeShield",
+   "text": "Flutter-based Earthquake Early Warning and Seismic Monitoring App",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "100-days-of-code-youtube",
+   "url": "https://github.com/codewithhari-om/100-days-of-code-youtube",
+   "text": "Source code for 100 days of code python course",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "codewithhari-om",
+   "url": "https://github.com/codewithhari-om/codewithhari-om",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "codimo",
+   "url": "https://github.com/codewithhari-om/codimo",
+   "text": "Lingo - Interactive platform for language learning.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "open-source-rover",
+   "url": "https://github.com/codewithhari-om/open-source-rover",
+   "text": "A build-it-yourself, 6-wheel rover based on the rovers on Mars!",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "trader-skill",
+   "url": "https://github.com/codewithhari-om/trader-skill",
+   "text": "11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Open_Duck_Mini",
+   "url": "https://github.com/codewithhari-om/Open_Duck_Mini",
+   "text": "Making a mini version of the BDX droid. https://discord.gg/UtJZsgfQGe",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "microduck",
+   "url": "https://github.com/codewithhari-om/microduck",
+   "text": "A Tiny biped duck robot 🦆",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "microban",
+   "url": "https://github.com/codewithhari-om/microban",
+   "text": "Microban is an affordable, fully 3D-printable, and 100% open-source humanoid robot. Powered by a Raspberry Pi Zero 2W and 19 Dynamixel servomotors, it serves as an accessible DIY platform for learning, experimentation, and research in robotics.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "trading-bot",
+   "url": "https://github.com/codewithhari-om/trading-bot",
+   "text": "A robust, modular, and scalable Python-based automatic intraday trading application using the Fyers API for Indian stock markets.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "PyTorch_MR",
+   "url": "https://github.com/codewithhari-om/PyTorch_MR",
+   "text": "Modern Robotics: Mechanics, Planning, and Control Code Library --- The primary purpose of the provided software is to be easy to read and educational, reinforcing the concepts in the book. The code is optimized neither for efficiency nor robustness.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ThinkPython2",
+   "url": "https://github.com/codewithhari-om/ThinkPython2",
+   "text": "LaTeX source and supporting code for Think Python, 2nd edition, by Allen Downey.",
+   "fork": true,
+   "stars": 0,
+   "language": "TeX",
+   "topics": []
+  },
+  {
+   "name": "Shadow-Byte",
+   "url": "https://github.com/codewithhari-om/Shadow-Byte",
+   "text": "π RuView: WiFi DensePose turns commodity WiFi signals into real-time human pose estimation, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "Sigma-Web-Dev-Course",
+   "url": "https://github.com/codewithhari-om/Sigma-Web-Dev-Course",
+   "text": "Source Code for Sigma Web Development Course",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ]
+}
