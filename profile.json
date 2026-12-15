@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "login": "codewithhari-om",
+  "seed": "#4285F4",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave"
+  ],
+  "hero": {
+    "greeting": "Yo, I'm",
+    "name": "Hari",
+    "subtitle": "learning to Build Autonomus Robots ",
+    "typing": true,
+    "avatarShape": "sunny",
+    "chips": [
+      {
+        "icon": "star",
+        "label": "Robotics 🤖"
+      },
+      {
+        "icon": "code",
+        "label": "Python 🐍"
+      },
+      {
+        "icon": "star",
+        "label": "Java / C / C++"
+      },
+      {
+        "icon": "star",
+        "label": "ROS/ROS2"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Building autonomous robots & smart hardware"
+      },
+      {
+        "icon": "code",
+        "label": "Low-level firmware, sensors & AI perception"
+      },
+      {
+        "icon": "psychology",
+        "label": "Specializig Into robotics automation, motion control & PCB design"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:cloudera",
+            "label": "C"
+          },
+          {
+            "icon": "brand:cplusplusbuilder",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Bash /Linux"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:ros",
+            "label": "ROS"
+          },
+          {
+            "icon": "code",
+            "label": "MATLAB / Gazebo"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "QuakeShield",
+      "microban",
+      "codimo",
+      "microduck"
+    ],
+    "overrides": {
+      "echo-bot": {
+        "shape": "flower"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/its_hary"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/codewithhari-om"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "hariomkumar84012@gmail.com"
+      },
+      {
+        "icon": "brand:openjdk",
+        "url": "https://www.linkedin.com/in/hari-omkumar/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
